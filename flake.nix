@@ -65,7 +65,7 @@
 
           kotoshu = mkBundle {
             pname = "kotoshu";
-            version = "1.0.24";
+            version = "1.0.25";
             gemList = gems.kotoshu.${system};
           };
 
@@ -100,7 +100,7 @@
           kotoshu-version = pkgs.runCommand "kotoshu-version-check" { } ''
             version_output="$(${kotoshu}/bin/kotoshu --version)"
             echo "$version_output"
-            echo "$version_output" | grep -q 'Kotoshu version 1.0.24'
+            echo "$version_output" | grep -q 'Kotoshu version 1.0.25'
             touch "$out"
           '';
 
@@ -134,7 +134,7 @@
             echo "$body"
             echo "$body" | grep -q '"name":"kotoshu-server"'
             echo "$body" | grep -q '"version":"1.2.5"'
-            echo "$body" | grep -q '"kotoshu_version":"1.0.24"'
+            echo "$body" | grep -q '"kotoshu_version":"1.0.25"'
 
             kill "$pid" 2>/dev/null || true
             wait "$pid" 2>/dev/null || true

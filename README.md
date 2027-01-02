@@ -1,6 +1,6 @@
 # kotoshu/kotoshu-nix
 
-A Nix flake for the Kotoshu spell checker: the `kotoshu` CLI (1.0.24) and the
+A Nix flake for the Kotoshu spell checker: the `kotoshu` CLI (1.0.25) and the
 `kotoshu-server` HTTP API (1.2.5).
 
 ## Outputs
@@ -10,8 +10,8 @@ A Nix flake for the Kotoshu spell checker: the `kotoshu` CLI (1.0.24) and the
 | `packages.<system>.kotoshu` | the `kotoshu` CLI (and its 27-gem runtime closure) |
 | `packages.<system>.kotoshu-server` | the `kotoshu-server` gem, `kotoshu` and the server-only gems |
 | `apps.<system>.kotoshu` / `apps.<system>.kotoshu-server` | `nix run` entry points |
-| `checks.<system>.kotoshu-version` | runs `kotoshu --version`, asserts `Kotoshu version 1.0.24` |
-| `checks.<system>.kotoshu-server-smoke` | boots `kotoshu-server` on 127.0.0.1 and asserts `GET /` returns the server name, version 1.2.5 and kotoshu_version 1.0.24 |
+| `checks.<system>.kotoshu-version` | runs `kotoshu --version`, asserts `Kotoshu version 1.0.25` |
+| `checks.<system>.kotoshu-server-smoke` | boots `kotoshu-server` on 127.0.0.1 and asserts `GET /` returns the server name, version 1.2.5 and kotoshu_version 1.0.25 |
 | `formatter.<system>` | `nixfmt-rfc-style` |
 
 Systems: `x86_64-linux`, `aarch64-linux`, `x86_64-darwin`, `arm64-darwin`.
@@ -56,7 +56,7 @@ Every gem is fetched from `https://rubygems.org/downloads/` by URL and SHA-256
 own gem home — no network access happens during the build.
 
 - `nix/gems.nix` is generated from resolved `Gemfile.lock` closures of
-  `gem "kotoshu", "1.0.24"` and `gem "kotoshu-server", "1.2.5"` for the four
+  `gem "kotoshu", "1.0.25"` and `gem "kotoshu-server", "1.2.5"` for the four
   systems. Native components (`kotoshu`, `lutaml`, `parsanol`, `precono`,
   `leptris`, `yeptris`, `ffi`) use the published precompiled platform gem for
   the system where one exists (`x86_64-linux-gnu`, `aarch64-linux-gnu`,

@@ -1,4 +1,4 @@
-# Generated from resolvable Gemfile.lock closures of kotoshu 1.0.24 and
+# Generated from resolvable Gemfile.lock closures of kotoshu 1.0.25 and
 # kotoshu-server 1.2.5 (ruby 4.1 bundler, platforms x86_64-linux,
 # aarch64-linux, x86_64-darwin, arm64-darwin). Every entry is a gem file
 # on rubygems.org pinned by SHA-256; native components use the published
@@ -87,9 +87,9 @@
       { name = "lutaml"; version = "0.12.82"; platform = "x86_64-linux-gnu"; file = "lutaml-0.12.82-x86_64-linux-gnu.gem";
         url = "https://rubygems.org/downloads/lutaml-0.12.82-x86_64-linux-gnu.gem";
         hash = "sha256-2Klk9bLAr488T0AsiuOS4o9oB2YO07O3p+U9ouHKjVA="; }
-      { name = "kotoshu"; version = "1.0.24"; platform = "x86_64-linux"; file = "kotoshu-1.0.24-x86_64-linux.gem";
-        url = "https://rubygems.org/downloads/kotoshu-1.0.24-x86_64-linux.gem";
-        hash = "sha256-6zaO7ab86cgLAbOpw///GjaM7Mi5G4eHN7O+ED96t70="; }
+      { name = "kotoshu"; version = "1.0.25"; platform = "x86_64-linux"; file = "kotoshu-1.0.25-x86_64-linux.gem";
+        url = "https://rubygems.org/downloads/kotoshu-1.0.25-x86_64-linux.gem";
+        hash = "sha256-InCZaDYy7bp0ECSMRCHPuEPEbHk0K9RXoukBuI6uijY="; }
     ];
     "aarch64-linux" = [
       { name = "ffi"; version = "1.17.4"; platform = "aarch64-linux-gnu"; file = "ffi-1.17.4-aarch64-linux-gnu.gem";
@@ -173,9 +173,9 @@
       { name = "lutaml"; version = "0.12.82"; platform = "aarch64-linux-gnu"; file = "lutaml-0.12.82-aarch64-linux-gnu.gem";
         url = "https://rubygems.org/downloads/lutaml-0.12.82-aarch64-linux-gnu.gem";
         hash = "sha256-iAz6XTCekKH9+yc9bIUWWM47Ol0Eh++pS84Fghg/+Ns="; }
-      { name = "kotoshu"; version = "1.0.24"; platform = "aarch64-linux"; file = "kotoshu-1.0.24-aarch64-linux.gem";
-        url = "https://rubygems.org/downloads/kotoshu-1.0.24-aarch64-linux.gem";
-        hash = "sha256-SOCrKUW1WBIutXmOjUh/gSrqd1/YNUVfKkcPCgZVAzc="; }
+      { name = "kotoshu"; version = "1.0.25"; platform = "aarch64-linux"; file = "kotoshu-1.0.25-aarch64-linux.gem";
+        url = "https://rubygems.org/downloads/kotoshu-1.0.25-aarch64-linux.gem";
+        hash = "sha256-beA0cXYOgvD9/+NzWswGqN34p6nDAPD3sy50ZfEkhF8="; }
     ];
     "x86_64-darwin" = [
       { name = "ffi"; version = "1.17.4"; platform = "x86_64-darwin"; file = "ffi-1.17.4-x86_64-darwin.gem";
@@ -259,9 +259,9 @@
       { name = "lutaml"; version = "0.12.82"; platform = "x86_64-darwin"; file = "lutaml-0.12.82-x86_64-darwin.gem";
         url = "https://rubygems.org/downloads/lutaml-0.12.82-x86_64-darwin.gem";
         hash = "sha256-TAjFAT4pUcmSId18isaK8jVb30yGark8Gz0QGR7bN8Y="; }
-      { name = "kotoshu"; version = "1.0.24"; platform = "x86_64-darwin"; file = "kotoshu-1.0.24-x86_64-darwin.gem";
-        url = "https://rubygems.org/downloads/kotoshu-1.0.24-x86_64-darwin.gem";
-        hash = "sha256-Wx/omgyJFKFwvZY0bAIaiJnVvy3GHEmEjgUzbOZHDyY="; }
+      { name = "kotoshu"; version = "1.0.25"; platform = "x86_64-darwin"; file = "kotoshu-1.0.25-x86_64-darwin.gem";
+        url = "https://rubygems.org/downloads/kotoshu-1.0.25-x86_64-darwin.gem";
+        hash = "sha256-z/hNrnz8V0g7izCnwSTsbfvqb+uMLZCM2cnFOW66lQo="; }
     ];
     "arm64-darwin" = [
       { name = "ffi"; version = "1.17.4"; platform = "arm64-darwin"; file = "ffi-1.17.4-arm64-darwin.gem";
@@ -345,9 +345,9 @@
       { name = "lutaml"; version = "0.12.82"; platform = "arm64-darwin"; file = "lutaml-0.12.82-arm64-darwin.gem";
         url = "https://rubygems.org/downloads/lutaml-0.12.82-arm64-darwin.gem";
         hash = "sha256-eVn7WN5Mx8CLjhjxKPe0MENPS8KWoza0jP3dYhCD6QY="; }
-      { name = "kotoshu"; version = "1.0.24"; platform = "arm64-darwin"; file = "kotoshu-1.0.24-arm64-darwin.gem";
-        url = "https://rubygems.org/downloads/kotoshu-1.0.24-arm64-darwin.gem";
-        hash = "sha256-930C2H7Ol++Z6qYxdDsxrkImGWlDJa/Bmh/1FwFu/SU="; }
+      { name = "kotoshu"; version = "1.0.25"; platform = "arm64-darwin"; file = "kotoshu-1.0.25-arm64-darwin.gem";
+        url = "https://rubygems.org/downloads/kotoshu-1.0.25-arm64-darwin.gem";
+        hash = "sha256-DMQkWg+/vmhRr7GYvZALYj38ItOAFKMJdz9AaO0QmLc="; }
     ];
   };
   "kotoshu-server" = {
@@ -433,9 +433,9 @@
       { name = "lutaml"; version = "0.12.82"; platform = "x86_64-linux-gnu"; file = "lutaml-0.12.82-x86_64-linux-gnu.gem";
         url = "https://rubygems.org/downloads/lutaml-0.12.82-x86_64-linux-gnu.gem";
         hash = "sha256-2Klk9bLAr488T0AsiuOS4o9oB2YO07O3p+U9ouHKjVA="; }
-      { name = "kotoshu"; version = "1.0.24"; platform = "x86_64-linux"; file = "kotoshu-1.0.24-x86_64-linux.gem";
-        url = "https://rubygems.org/downloads/kotoshu-1.0.24-x86_64-linux.gem";
-        hash = "sha256-6zaO7ab86cgLAbOpw///GjaM7Mi5G4eHN7O+ED96t70="; }
+      { name = "kotoshu"; version = "1.0.25"; platform = "x86_64-linux"; file = "kotoshu-1.0.25-x86_64-linux.gem";
+        url = "https://rubygems.org/downloads/kotoshu-1.0.25-x86_64-linux.gem";
+        hash = "sha256-InCZaDYy7bp0ECSMRCHPuEPEbHk0K9RXoukBuI6uijY="; }
       { name = "logger"; version = "1.7.0"; platform = "ruby"; file = "logger-1.7.0.gem";
         url = "https://rubygems.org/downloads/logger-1.7.0.gem";
         hash = "sha256-GW7ex8xEtmz7QPl1XOEbOS8h95Z2lq8V0nTd5+3/AgM="; }
@@ -546,9 +546,9 @@
       { name = "lutaml"; version = "0.12.82"; platform = "aarch64-linux-gnu"; file = "lutaml-0.12.82-aarch64-linux-gnu.gem";
         url = "https://rubygems.org/downloads/lutaml-0.12.82-aarch64-linux-gnu.gem";
         hash = "sha256-iAz6XTCekKH9+yc9bIUWWM47Ol0Eh++pS84Fghg/+Ns="; }
-      { name = "kotoshu"; version = "1.0.24"; platform = "aarch64-linux"; file = "kotoshu-1.0.24-aarch64-linux.gem";
-        url = "https://rubygems.org/downloads/kotoshu-1.0.24-aarch64-linux.gem";
-        hash = "sha256-SOCrKUW1WBIutXmOjUh/gSrqd1/YNUVfKkcPCgZVAzc="; }
+      { name = "kotoshu"; version = "1.0.25"; platform = "aarch64-linux"; file = "kotoshu-1.0.25-aarch64-linux.gem";
+        url = "https://rubygems.org/downloads/kotoshu-1.0.25-aarch64-linux.gem";
+        hash = "sha256-beA0cXYOgvD9/+NzWswGqN34p6nDAPD3sy50ZfEkhF8="; }
       { name = "logger"; version = "1.7.0"; platform = "ruby"; file = "logger-1.7.0.gem";
         url = "https://rubygems.org/downloads/logger-1.7.0.gem";
         hash = "sha256-GW7ex8xEtmz7QPl1XOEbOS8h95Z2lq8V0nTd5+3/AgM="; }
@@ -659,9 +659,9 @@
       { name = "lutaml"; version = "0.12.82"; platform = "x86_64-darwin"; file = "lutaml-0.12.82-x86_64-darwin.gem";
         url = "https://rubygems.org/downloads/lutaml-0.12.82-x86_64-darwin.gem";
         hash = "sha256-TAjFAT4pUcmSId18isaK8jVb30yGark8Gz0QGR7bN8Y="; }
-      { name = "kotoshu"; version = "1.0.24"; platform = "x86_64-darwin"; file = "kotoshu-1.0.24-x86_64-darwin.gem";
-        url = "https://rubygems.org/downloads/kotoshu-1.0.24-x86_64-darwin.gem";
-        hash = "sha256-Wx/omgyJFKFwvZY0bAIaiJnVvy3GHEmEjgUzbOZHDyY="; }
+      { name = "kotoshu"; version = "1.0.25"; platform = "x86_64-darwin"; file = "kotoshu-1.0.25-x86_64-darwin.gem";
+        url = "https://rubygems.org/downloads/kotoshu-1.0.25-x86_64-darwin.gem";
+        hash = "sha256-z/hNrnz8V0g7izCnwSTsbfvqb+uMLZCM2cnFOW66lQo="; }
       { name = "logger"; version = "1.7.0"; platform = "ruby"; file = "logger-1.7.0.gem";
         url = "https://rubygems.org/downloads/logger-1.7.0.gem";
         hash = "sha256-GW7ex8xEtmz7QPl1XOEbOS8h95Z2lq8V0nTd5+3/AgM="; }
@@ -772,9 +772,9 @@
       { name = "lutaml"; version = "0.12.82"; platform = "arm64-darwin"; file = "lutaml-0.12.82-arm64-darwin.gem";
         url = "https://rubygems.org/downloads/lutaml-0.12.82-arm64-darwin.gem";
         hash = "sha256-eVn7WN5Mx8CLjhjxKPe0MENPS8KWoza0jP3dYhCD6QY="; }
-      { name = "kotoshu"; version = "1.0.24"; platform = "arm64-darwin"; file = "kotoshu-1.0.24-arm64-darwin.gem";
-        url = "https://rubygems.org/downloads/kotoshu-1.0.24-arm64-darwin.gem";
-        hash = "sha256-930C2H7Ol++Z6qYxdDsxrkImGWlDJa/Bmh/1FwFu/SU="; }
+      { name = "kotoshu"; version = "1.0.25"; platform = "arm64-darwin"; file = "kotoshu-1.0.25-arm64-darwin.gem";
+        url = "https://rubygems.org/downloads/kotoshu-1.0.25-arm64-darwin.gem";
+        hash = "sha256-DMQkWg+/vmhRr7GYvZALYj38ItOAFKMJdz9AaO0QmLc="; }
       { name = "logger"; version = "1.7.0"; platform = "ruby"; file = "logger-1.7.0.gem";
         url = "https://rubygems.org/downloads/logger-1.7.0.gem";
         hash = "sha256-GW7ex8xEtmz7QPl1XOEbOS8h95Z2lq8V0nTd5+3/AgM="; }
